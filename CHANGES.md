@@ -17,3 +17,12 @@ history.
 * The README install line and example name `@seneca/config`.
 * The tests load the entity plugin by its full name (`@seneca/entity`, B14)
   and check the `canon` option.
+* Tests run on the Node.js test runner (`node:test`) with
+  `node:assert/strict` instead of jest 29. They stay in TypeScript:
+  `npm test` compiles them with `src/` into `dist-test/` (`tsc -p test`,
+  ignored by git) and runs them with a coverage report of `src/`, with no
+  threshold. The 8 tests are the same. `toMatchObject` is
+  `partialDeepStrictEqual`, plus a length check of each list it compared.
+  jest, `@types/jest`, esbuild, esbuild-jest, `jest.config.js` and the
+  `test-watch` script are removed. The repository has an `.nvmrc` that
+  selects Node.js 24.
