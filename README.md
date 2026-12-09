@@ -56,10 +56,11 @@ Review the [unit tests](test/Config.test.ts) for more examples.
 
 ## Options
 
-* `debug` : boolean
-* `numparts` : number
-* `canon` : object
-* `init$` : boolean
+* `debug` : boolean <i><small>false</small></i>
+* `numparts` : number <i><small>8</small></i>
+* `canon.zone` : any
+* `canon.base` : string <i><small>"sys"</small></i>
+* `canon.name` : string <i><small>"config"</small></i>
 
 
 <!--END:options-->
@@ -88,6 +89,7 @@ Review the [unit tests](test/Config.test.ts) for more examples.
 Get a config value by key.
 
 
+
 #### Parameters
 
 
@@ -98,6 +100,7 @@ Get a config value by key.
 ### &laquo; `sys:config,init:val` &raquo;
 
 Initialise a config value by key (must not exist).
+
 
 
 #### Parameters
@@ -113,6 +116,7 @@ Initialise a config value by key (must not exist).
 List config values by query.
 
 
+
 #### Parameters
 
 
@@ -125,6 +129,7 @@ List config values by query.
 Get a map of config values by key prefix (dot separated).
 
 
+
 #### Parameters
 
 
@@ -135,6 +140,7 @@ Get a map of config values by key prefix (dot separated).
 ### &laquo; `sys:config,set:val` &raquo;
 
 Set a config value by key (must exist).
+
 
 
 #### Parameters
